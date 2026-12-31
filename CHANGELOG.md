@@ -1,6 +1,15 @@
 # Changelog
 All notable changes to this project will be documented in this file, in reverse chronological order by release.
 
+## 2.1.0
+
+### Added
+- `Nip\Framework\Application`: the folders of a Symfony application, the default service providers, and PHP errors in the log
+- `Nip\Framework\DefaultProviders`: the service providers of the installed packages
+
+### Changed
+- Requires PHP 8.2 and the releases of the packages that are built on Symfony components
+
 ## 1.0.0
 ### Deprecated
 - rename all occurrences of DATE_DB
